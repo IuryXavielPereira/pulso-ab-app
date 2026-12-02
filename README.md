@@ -1,3 +1,11 @@
 # Pulso A/B
 
-Demo em HTML e JavaScript, sem dependencias. Abra index.html no navegador. Use o CSV modelo para testar a importacao, o resumo e a exportacao via impressao. Dados processados localmente.
+Versao Next.js para teste. A importacao de CSV ocorre no navegador.
+
+1. npm ci
+2. npm run dev
+3. Abra http://localhost:3000
+
+Testes automatizados: npm test. Build: npm run build.
+
+O teste completo de importacao pelo navegador ainda nao foi concluido.
